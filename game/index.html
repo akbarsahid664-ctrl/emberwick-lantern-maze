@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberwick Lantern — a maze at dusk</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <header id="topbar">
+    <div id="brand">
+      <span id="brand-flame" aria-hidden="true"></span>
+      <div>
+        <h1>Emberwick Lantern</h1>
+        <p id="tagline">Light the gate. Mind the thorns.</p>
+      </div>
+    </div>
+    <div id="hud" role="status" aria-label="Run status">
+      <div class="hud-box"><span class="hud-label">Level</span><span id="hud-level" class="hud-value">1 / 5</span></div>
+      <div class="hud-box"><span class="hud-label">Time</span><span id="hud-time" class="hud-value">0:00.0</span></div>
+      <div class="hud-box"><span class="hud-label">Steps</span><span id="hud-steps" class="hud-value">0</span></div>
+      <div class="hud-box"><span class="hud-label">Ember shards</span><span id="hud-shards" class="hud-value">0 / 3</span></div>
+      <div class="hud-box"><span class="hud-label">Gate</span><span id="hud-gate" class="hud-value locked">Locked</span></div>
+    </div>
+  </header>
+
+  <section id="play-area">
+    <div id="board-wrap">
+      <canvas id="board" width="760" height="660" aria-label="The maze"></canvas>
+      <div id="banner" hidden></div>
+    </div>
+
+    <aside id="side">
+      <div class="panel" id="map-panel">
+        <h2>Parchment map</h2>
+        <canvas id="minimap" width="300" height="300" aria-label="Map that fills as you explore"></canvas>
+        <p id="map-caption">The map inks itself where your lantern has been.</p>
+      </div>
+
+      <div class="panel" id="tools-panel">
+        <h2>Tools</h2>
+        <div class="tool-row">
+          <button id="btn-flare" type="button">Flare <kbd>F</kbd></button>
+          <span id="flare-count" class="tool-count">x2</span>
+          <span class="tool-note">reveals a wide ring</span>
+        </div>
+        <div class="tool-row">
+          <button id="btn-chalk" type="button">Chalk mark <kbd>C</kbd></button>
+          <span id="chalk-count" class="tool-count">x0</span>
+          <span class="tool-note">mark a dead end</span>
+        </div>
+        <div class="tool-row">
+          <button id="btn-shears" type="button">Vine shears <kbd>X</kbd></button>
+          <span id="shears-count" class="tool-count">x0</span>
+          <span class="tool-note">cut a vine gate</span>
+        </div>
+        <div class="tool-row">
+          <button id="btn-restart" type="button">Restart level <kbd>R</kbd></button>
+          <button id="btn-sound" type="button">Sound: on</button>
+        </div>
+      </div>
+
+      <div class="panel" id="help-panel">
+        <h2>How to play</h2>
+        <ul>
+          <li><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> or arrow keys to walk.</li>
+          <li>Click a corridor to walk there; click a wall to peek.</li>
+          <li>Collect every <strong class="ember">ember shard</strong> to unlock the glowing gate.</li>
+          <li><strong class="thorn">Thorn patches</strong> cost +5s. Wrong turns cost steps.</li>
+          <li>Find <strong class="shear">shears</strong> to cut vine gates and open shortcuts.</li>
+        </ul>
+        <div id="level-picker" aria-label="Choose level"></div>
+      </div>
+    </aside>
+  </section>
+
+  <footer id="footbar">
+    <span id="message">Find the ember shards, then reach the gate.</span>
+    <span id="best"></span>
+  </footer>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
