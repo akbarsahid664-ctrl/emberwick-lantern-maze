@@ -4,7 +4,8 @@
 [![rank](https://make.fun/badge/best-maze-game-20261212-1200/akbarsahid664-ctrl/emberwick-lantern-maze/rank.svg)](https://make.fun/c/best-maze-game-20261212-1200)
 [![reward](https://make.fun/badge/best-maze-game-20261212-1200/akbarsahid664-ctrl/emberwick-lantern-maze/reward.svg)](https://make.fun/c/best-maze-game-20261212-1200)
 
-A dusk maze game for the [make.fun best maze game bounty](https://make.fun/c/best-maze-game-20261212-1200).
+A dusk maze game for the [make.fun best maze game bounty](https://make.fun/bounty/best-maze-game-20261212-1200)
+([competition page](https://make.fun/c/best-maze-game-20261212-1200)).
 You are the lantern keeper of Emberwick: cross the hedge maze, gather every
 ember shard to unlock the glowing gate, and mind the thorns — they cost time.
 
